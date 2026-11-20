@@ -120,7 +120,7 @@ T = [
 ("Consigliato", "Recommended"),
 ("€14,99", "€14.99"),
 ("/ anno", "/ year"),
-("oppure €44,99 una tantum — a vita, nessun rinnovo.", "or €44.99 one time: for life, no renewal."),
+("oppure €34,99 una tantum — a vita, nessun rinnovo.", "or €34.99 one time: for life, no renewal."),
 ("Confronto diretto tra due referti", "Side-by-side comparison of two reports"),
 ("Un profilo in più per un familiare", "An extra profile for a family member"),
 ("Avviso sui valori in movimento da 3 controlli", "Alert on values moving for 3 check-ups"),
@@ -132,8 +132,8 @@ T = [
  "Report recognition stays free in any case and no data is ever deleted: if you don't renew, your archive and charts remain yours."),
 ("Domande frequenti", "Frequently asked questions"),
 ("Quanto costa?", "How much does it cost?"),
-("L'app è gratuita e la lettura dei referti lo resta per sempre, senza limiti di scansioni. Refertrack+ costa €14,99 all'anno oppure €44,99 una tantum (a vita, senza rinnovo) e aggiunge confronto tra referti, un profilo in più, avvisi sui valori in movimento, condivisione del grafico, le date esatte dei richiami dei vaccini col libretto di famiglia e promemoria illimitati.",
- "The app is free and report reading stays free forever, with no scan limits. Refertrack+ costs €14.99 a year or €44.99 one time (for life, no renewal) and adds comparison between reports, an extra profile, alerts on moving values, chart sharing, exact vaccine booster dates with a family record, and unlimited reminders."),
+("L'app è gratuita e la lettura dei referti lo resta per sempre, senza limiti di scansioni. Refertrack+ costa €14,99 all'anno oppure €34,99 una tantum (a vita, senza rinnovo) e aggiunge confronto tra referti, un profilo in più, avvisi sui valori in movimento, condivisione del grafico, le date esatte dei richiami dei vaccini col libretto di famiglia e promemoria illimitati.",
+ "The app is free and report reading stays free forever, with no scan limits. Refertrack+ costs €14.99 a year or €34.99 one time (for life, no renewal) and adds comparison between reports, an extra profile, alerts on moving values, chart sharing, exact vaccine booster dates with a family record, and unlimited reminders."),
 ("I miei dati sanitari sono al sicuro?", "Is my health data safe?"),
 ("Sì: foto e valori vengono elaborati sul tuo iPhone, mai su un server di Refertrack. Non c'è un account da creare, non c'è tracciamento e l'unico backup è quello del tuo iCloud personale, se lo attivi.",
  "Yes: photos and values are processed on your iPhone, never on a Refertrack server. There is no account to create, no tracking, and the only backup is your personal iCloud, if you turn it on."),
@@ -241,7 +241,7 @@ ld = {"@context": "https://schema.org", "@graph": [
   "screenshot": "https://matteolubinu.github.io/refertrack/assets/screens/01-dashboard.webp",
   "offers": [{"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "EUR"},
              {"@type": "Offer", "name": "Refertrack+ yearly", "price": "14.99", "priceCurrency": "EUR"},
-             {"@type": "Offer", "name": "Refertrack+ lifetime", "price": "44.99", "priceCurrency": "EUR"}]},
+             {"@type": "Offer", "name": "Refertrack+ lifetime", "price": "34.99", "priceCurrency": "EUR"}]},
  {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]}
 head = re.sub(r'<script type="application/ld\+json">.*?</script>\n', '<script type="application/ld+json">\n' + json.dumps(ld, ensure_ascii=False, indent=2) + '\n</script>\n', head, flags=re.S)
 
