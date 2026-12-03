@@ -17,8 +17,8 @@ sulla scheda App Store.
 
 ## Se i prezzi cambiano
 Le cifre compaiono in tre punti di `index.html`: la sezione `#prezzi`, la prima domanda della FAQ e
-il `<meta name="description">`. Vanno tenute allineate a `Products.storekit` dell'app e alla scheda
-App Store Connect.
+l'offerta nei dati strutturati; l'inglese si rigenera con `python3 tools/translate_en.py`. Vanno tenute
+allineate al prezzo mostrato sulla scheda App Store (Refertrack+ è un acquisto unico).
 
 ## Sviluppo locale
 ```bash
